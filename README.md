@@ -5,7 +5,7 @@
 Made by Kario Studio. Not affiliated with, endorsed by or sponsored by xAI or Grok.
 
 [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/niebmpjbnghbfnjbbeajlndkjpgpamhi?label=Chrome%20Web%20Store)](https://chromewebstore.google.com/detail/grok-media-downloader/niebmpjbnghbfnjbbeajlndkjpgpamhi)
-[![Chrome Web Store Users](https://img.shields.io/chrome-web-store/users/niebmpjbnghbfnjbbeajlndkjpgpamhi)](https://chromewebstore.google.com/detail/grok-media-downloader/niebmpjbnghbfnjbbeajlndkjpgpamhi)
+[![Chrome Web Store Rating](https://img.shields.io/chrome-web-store/rating/niebmpjbnghbfnjbbeajlndkjpgpamhi)](https://chromewebstore.google.com/detail/grok-media-downloader/niebmpjbnghbfnjbbeajlndkjpgpamhi)
 
 ## Links
 
