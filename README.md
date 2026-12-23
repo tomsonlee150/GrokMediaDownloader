@@ -1,6 +1,8 @@
 # GrokMediaDownloader
 
-**The ultimate Chrome extension for downloading and managing media from Grok AI.**
+**A Chrome extension that downloads your Grok Imagine images and videos in bulk, sorted into folders with the file names you choose.**
+
+Made by Kario Studio. Not affiliated with, endorsed by or sponsored by xAI or Grok.
 
 [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/niebmpjbnghbfnjbbeajlndkjpgpamhi?label=Chrome%20Web%20Store)](https://chromewebstore.google.com/detail/grok-media-downloader/niebmpjbnghbfnjbbeajlndkjpgpamhi)
 [![Chrome Web Store Users](https://img.shields.io/chrome-web-store/users/niebmpjbnghbfnjbbeajlndkjpgpamhi)](https://chromewebstore.google.com/detail/grok-media-downloader/niebmpjbnghbfnjbbeajlndkjpgpamhi)
@@ -16,64 +18,97 @@
 ## Features
 
 ### Whole Library Download
-Scan and download your complete Grok Imagine library through Grok's current media backend (post-July-2026), not just the legacy favourites list. Three download sources: Favorites, Tags, or All Generated Media (grouped by conversation). Free accounts can scan the last 7 days; PRO removes the cap.
+Scan and download the images and videos you generated in Grok Imagine, sorted into folders by conversation. Free accounts get images from the last 7 days; PRO adds videos and removes the 7-day limit. Files you uploaded yourself are not included.
 [Learn more →](https://grokmedia.kario-studio.com/library-download.html)
 
-### 1080p & HD Upgrade
-Download the best available rendition (1080p > HD > original) and upgrade videos SD → HD → 1080p across your favorites or your whole library, with a per-tier preview before you start. 1080p upscaling additionally requires a SuperGrok Heavy account.
+Two more sources are available: **Tags** and **Favorites**. Favorites reads Grok's older list, which can miss media made after July 2026, so use the whole library for recent items.
+
+### HD & 1080p Upgrade (PRO)
+Ask Grok to upscale your videos to 720p in batches, across your whole library or your Favorites, with a count per quality before you start. 1080p also needs a SuperGrok Heavy subscription on your Grok account. Upgrade first, then download: a video you already downloaded from the whole library or a Tag is not downloaded again in the higher quality.
 
 ### Tag-Based Download
-Download media from a specific Grok tag (folder). Each tag keeps its own download history and files are organized under `tags/{tagName}/`.
+Download everything in one Grok tag. Each tag keeps its own download history, and files go into a folder named after the tag. Images are free; videos need PRO.
 
 ### Custom Filename Templates
-Three filename modes: **Grok Native**, **Prompt Based**, or **Custom** (free-form templates with tokens like `{date}`, `{prompt}`, `{quality}`). Available to all users.
+Three filename modes: **Grok Native**, **Prompt Based**, or **Custom** (templates with `{date}`, `{time}`, `{datetime}`, `{id}`, `{shortid}`, `{prompt}` and, for videos from Favorites and Tags, `{quality}`). Available to all users.
 
-### Delete Old (Bulk Delete)
-Permanently delete library items generated within a date range, using the same call as Grok's own Saved page. Generated media only; uploads are never touched.
+### Delete Old (PRO)
+Permanently delete generated items created in a date range you choose, using the same call as Grok's own Saved page. Dates are counted in UTC. You see the count and confirm before anything is deleted. Files you uploaded yourself are not touched.
 
-### Video Generation Queue
-Automatically queue and track multiple video generation tasks. Monitor progress and download completed videos in batch.
+### Video Gen Queue
+Click "🎯 Queue" in the popup and keep the queue panel open. Open an image's page on Grok, click the 🎯 button on the page, enter a prompt and click "Add to Queue". Repeat for other images, then click Start in the panel. The extension generates the videos one after another in your Grok tab. Free accounts can generate 50 videos with it; PRO has no limit. The generated videos appear in your Grok library.
 [Learn more →](https://grokmedia.kario-studio.com/video-gen-queue.html)
 
-### Story Mode
-Create multi-scene stories with consistent characters. Interactive filmstrip lets you select any frame for continuation. Frame Lock auto-locks your selection and trims on export for seamless transitions.
-[Learn more →](https://grokmedia.kario-studio.com/story-mode.html)
+### Stream Capture (PRO)
+Turn it on and the extension collects images while Grok generates them on the page. Click "Download Captured" to save them, before you reload or close the tab. Images only.
+[Learn more →](https://grokmedia.kario-studio.com/stream-capture.html)
 
-### Stream Capture
-Capture media in real-time as Grok generates it. No quality loss — get the original HD output.
-
-### Project Downloads
-Download entire Grok projects (source image + generated videos) organized in folders.
+### Group by Project
+For Favorites: puts a source image and the videos made from it into one folder. Videos need PRO.
 [Learn more →](https://grokmedia.kario-studio.com/project-download.html)
 
 ## Free vs PRO
 
 | Feature | Free | PRO |
 |---------|------|-----|
-| Generate List (Smart List) | ✅ | ✅ |
-| Favorite image download | ✅ | ✅ |
-| Download history tracking | ✅ | ✅ |
-| Download source selector | ✅ All 3 sources | ✅ All 3 sources |
-| Custom Filename Templates | ✅ | ✅ |
-| Whole Library Download | Last 7 days | ✅ Full library |
-| Video Generation Queue | 50 uses | ✅ Unlimited |
-| Date range filter | ❌ | ✅ |
-| Video download | ❌ | ✅ |
+| Image downloads (whole library, Tags, Favorites) | ✅ | ✅ |
+| Video downloads | ❌ | ✅ |
+| Whole library | Images from the last 7 days | ✅ Images and videos, no time limit |
+| Conversation and tag folders, custom file names, .json metadata | ✅ | ✅ |
+| Download history | ✅ | ✅ |
+| Video Gen Queue | 50 videos in total | ✅ No limit |
+| Date filter | ❌ | ✅ |
 | HD / 1080p Upgrade | ❌ | ✅ |
-| Tag-Based Download | ❌ | ✅ |
-| Project downloads | ❌ | ✅ |
-| Delete Old (Bulk Delete) | ❌ | ✅ |
-| Export / Import data | ❌ | ✅ |
 | Stream Capture | ❌ | ✅ |
-| Story Mode (Video Studio export) | ❌ | ✅ |
+| Delete Old | ❌ | ✅ |
+| Export / import download history | ❌ | ✅ |
 
-**PRO License**: One-time purchase, lifetime access, 3 devices per key. [Get PRO →](https://grokmedia.kario-studio.com/pricing.html)
+**PRO License**: one-time purchase, 3 devices per key. [Get PRO →](https://grokmedia.kario-studio.com/pricing.html)
 
 ## Changelog
 
 Full release notes: [Changelog](https://grokmedia.kario-studio.com/changelog.html)
 
-### v2.6.0 (Latest, 2026-10-26)
+### v2.6.10 (Latest, 2026-12-22)
+- Fixed: in the free version, "2. Start Download" no longer turns grey for All Generated Media after you cancel the summary or close the popup during the scan. "Stop Download" also works again for free users while such a download is running
+
+### v2.6.9 (2026-12-15)
+- **Video Gen Queue and HD Upgrade wait their turn**: Grok now runs one generation at a time per account. When Grok is busy, the queue and HD Upgrade wait and send the same item again instead of failing at once
+- **Video Gen Queue works again** on Grok's new post-page editor, and your video length, resolution and mode settings reach Grok again
+- The planned pause every 250 videos no longer runs long when the screen is locked or the tab is in the background
+- Generate List shows how many newer items it has checked when you pick an older date range
+- Story Mode's popup entry is hidden: on Grok's new editor its submit button edits an image instead of making a video
+
+### v2.6.8 (2026-12-13)
+- Simplified Chinese interface; Traditional Chinese wording fixes
+
+### v2.6.7 (2026-12-10)
+- The popup no longer loads the extension's scripts into sites other than grok.com
+- A download that finishes within a second or two shows its summary in the open popup
+
+### v2.6.6 (2026-12-09)
+- One-time card about Grok Media Manager, our extension for searching, tagging and sorting a Grok library
+
+### v2.6.5 (2026-12-08)
+- The download summary shows the real totals and appears once per run
+- The rating card no longer appears right after a download with failures
+
+### v2.6.4 (2026-11-29)
+- One-time "rate us / report a problem" card after three downloads without failures; popup link to Grok Media Manager
+
+### v2.6.3 (2026-11-23)
+- **Works on any grok.com page**, including grok.com/library, after Grok moved Imagine into its main app
+
+### v2.6.2 (2026-11-11)
+- Reopening the popup during your very first library scan shows the live progress again
+
+### v2.6.1 (2026-11-02)
+- Correct progress bar with an estimated time left
+- Delete Old's scan keeps running when the popup is closed; nothing is deleted without your confirmation
+- Library scans wait longer and retry when Grok limits requests
+- Activation falls back safely if the license server answers in an unexpected format
+
+### v2.6.0 (2026-10-26)
 - **License activation moves to Kario's own license server**; existing keys keep working. Already-activated devices need nothing. On a new computer or after a reinstall, enter the same key you received by email. If the license server cannot be reached, the extension falls back to the original Lemon Squeezy activation by itself
 - **Device slots counted sensibly**: each key covers 3 devices. A fixed device id in Chrome sync storage means reinstalling on the same computer no longer uses up a slot, and removing the extension frees its slot. The popup shows the masked key and "Devices: n / 3"
 - **Clear activation errors in all six languages**: invalid key, key for a different product, device limit reached, key disabled after a refund, server unreachable
@@ -144,8 +179,8 @@ Full release notes: [Changelog](https://grokmedia.kario-studio.com/changelog.htm
 
 ### v2.0.0
 - Major UI overhaul
-- Added Stream Capture for real-time video download
-- Added HD Upgrade for image quality enhancement
+- Added Stream Capture
+- Added HD Upgrade
 - Added Project Downloads
 
 ## Bug Reports & Feature Requests
@@ -160,7 +195,7 @@ When reporting a bug, please include:
 
 ## Privacy
 
-GrokMediaDownloader respects your privacy. Downloads run entirely in your browser and we do not collect personal data. Activating a PRO key sends only the license key, a random device id and a browser/OS label to our license server. Read our full [Privacy Policy](https://grokmedia.kario-studio.com/privacy.html).
+GrokMediaDownloader respects your privacy. Scanning and downloading run in your browser, and your prompts, images and videos are never sent to us. Activating a PRO key sends the license key, a random device id, a browser/OS label and the extension version to our license server; older Lemon Squeezy keys are also checked with Lemon Squeezy. If you uninstall after activating, Chrome opens a page on our server that frees your device slot. Read our full [Privacy Policy](https://grokmedia.kario-studio.com/privacy.html).
 
 ## License
 
