@@ -69,7 +69,18 @@ For Favorites: puts a source image and the videos made from it into one folder. 
 
 Full release notes: [Changelog](https://grokmedia.kario-studio.com/changelog.html)
 
-### v2.6.10 (Latest, 2026-12-22)
+### v2.6.12 (Latest, 2026-12-26)
+- **Prompts are saved while they are being fetched**: Generate List now saves them on your computer after every 50 conversations instead of once at the end. If Chrome crashes, or the Grok tab is closed or reloaded, at most the prompts of the last 50 conversations are lost, and the next Generate List reuses the saved ones
+
+### v2.6.11 (2026-12-25)
+- **Fix: "Reset Download History" clears the history of the source you selected** (Favorite, Tag or All Generated Media). Before, it only cleared the Favorite history, so files from All Generated Media still counted as downloaded. With Tag selected, it clears the history of all tags. With All Generated Media selected, the saved prompts are cleared too and fetched again when needed. After a reset, click Generate List again
+- Fix: the download button no longer switches back to "Stop Download" after a download has finished
+- Fix: Delete Old only deletes the items on the list you confirmed. If a scan in another Grok tab has replaced that list, nothing is deleted and you are asked to scan again
+- Fix: with an empty Custom filename template, videos from Favorites and Tags, and files saved with Group by Project, get a default name instead of "null"
+- Fix: HD Upgrade no longer opens Grok's Saved page when it finishes, so it no longer interrupts a download, a scan or the queue running in the same tab
+- Story Mode's side panel now says that it is out of service and lists what still works. Saved storyboards are not deleted
+
+### v2.6.10 (2026-12-22)
 - Fixed: in the free version, "2. Start Download" no longer turns grey for All Generated Media after you cancel the summary or close the popup during the scan. "Stop Download" also works again for free users while such a download is running
 
 ### v2.6.9 (2026-12-15)
