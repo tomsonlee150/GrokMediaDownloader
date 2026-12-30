@@ -21,7 +21,7 @@ Made by Kario Studio. Not affiliated with, endorsed by or sponsored by xAI or Gr
 Scan and download the images and videos you generated in Grok Imagine, sorted into folders by conversation. Free accounts get images from the last 7 days; PRO adds videos and removes the 7-day limit. Files you uploaded yourself are not included.
 [Learn more →](https://grokmedia.kario-studio.com/library-download.html)
 
-Two more sources are available: **Tags** and **Favorites**. Favorites reads Grok's older list, which can miss media made after July 2026, so use the whole library for recent items.
+Two more sources are available: **Tags** and **Favorites**. Favorites reads Grok's older Favorites list. Grok now keeps everything you make in your Library, so to save it all, use the whole library.
 
 ### HD & 1080p Upgrade (PRO)
 Ask Grok to upscale your videos to 720p in batches, across your whole library or your Favorites, with a count per quality before you start. 1080p also needs a SuperGrok Heavy subscription on your Grok account. Upgrade first, then download: a video you already downloaded from the whole library or a Tag is not downloaded again in the higher quality.
@@ -69,7 +69,14 @@ For Favorites: puts a source image and the videos made from it into one folder. 
 
 Full release notes: [Changelog](https://grokmedia.kario-studio.com/changelog.html)
 
-### v2.6.12 (Latest, 2026-12-26)
+### v2.6.13 (Latest, 2026-12-30)
+- **Fix: Delete Old and the download date range use the dates on your own computer**: a day runs from midnight to midnight where you are. Before, a range could start and end some hours early or late, so items near its first or last day could be left out or included by mistake
+- Fix: if a date is only partly filled in, Delete Old and Generate List now ask you to complete it instead of treating that side as unlimited. A side you leave blank still means no limit
+- Fix: after Generate List, the popup now asks you to press "Start Download". Before, it could say "Downloading Images" although nothing had started yet
+- Fix: files that Chrome did not save are now counted as failed, and the summary says why, for example because the save window was closed or the disk is full. Click the download button again, even if it says "Completed", to retry those images and videos
+- If you made a list with a date range before this update, the popup asks you once to click Generate List again. Your download history is kept
+
+### v2.6.12 (2026-12-26)
 - **Prompts are saved while they are being fetched**: Generate List now saves them on your computer after every 50 conversations instead of once at the end. If Chrome crashes, or the Grok tab is closed or reloaded, at most the prompts of the last 50 conversations are lost, and the next Generate List reuses the saved ones
 
 ### v2.6.11 (2026-12-25)
