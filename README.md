@@ -33,7 +33,7 @@ Download everything in one Grok tag. Each tag keeps its own download history, an
 Three filename modes: **Grok Native**, **Prompt Based**, or **Custom** (templates with `{date}`, `{time}`, `{datetime}`, `{id}`, `{shortid}`, `{prompt}` and, for videos from Favorites and Tags, `{quality}`). Available to all users.
 
 ### Delete Old (PRO)
-Permanently delete generated items created in a date range you choose, using the same call as Grok's own Saved page. Dates are counted in UTC. You see the count and confirm before anything is deleted. Files you uploaded yourself are not touched.
+Permanently delete generated items created in a date range you choose, using the same call as Grok's own Saved page. Dates follow the calendar on your own computer. You see the count and confirm before anything is deleted. Files you uploaded yourself are not touched.
 
 ### Video Gen Queue
 Click "🎯 Queue" in the popup and keep the queue panel open. Open an image's page on Grok, click the 🎯 button on the page, enter a prompt and click "Add to Queue". Repeat for other images, then click Start in the panel. The extension generates the videos one after another in your Grok tab. Free accounts can generate 50 videos with it; PRO has no limit. The generated videos appear in your Grok library.
