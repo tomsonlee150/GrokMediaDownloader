@@ -9,17 +9,17 @@ Made by Kario Studio. Not affiliated with, endorsed by or sponsored by xAI or Gr
 
 ## Links
 
-- **Official Website**: [grokmedia.kario-studio.com](https://grokmedia.kario-studio.com)
+- **Official Website**: [kariomedia.com](https://kariomedia.com/downloader/)
 - **Chrome Web Store**: [Install GrokMediaDownloader](https://chromewebstore.google.com/detail/grok-media-downloader/niebmpjbnghbfnjbbeajlndkjpgpamhi)
-- **Publisher**: [Kario Studio](https://grokmedia.kario-studio.com)
+- **Publisher**: [Kario Studio](https://kariomedia.com/)
 - **Pricing**: [Free & PRO Plans](https://grokmedia.kario-studio.com/pricing.html)
-- **FAQ**: [Frequently Asked Questions](https://grokmedia.kario-studio.com/faq.html)
+- **FAQ**: [Frequently Asked Questions](https://kariomedia.com/downloader/faq/)
 
 ## Features
 
 ### Whole Library Download
 Scan and download the images and videos you generated in Grok Imagine, sorted into folders by conversation. Free accounts get images from the last 7 days; PRO adds videos and removes the 7-day limit. Files you uploaded yourself are not included.
-[Learn more →](https://grokmedia.kario-studio.com/library-download.html)
+[Learn more →](https://kariomedia.com/download-all-grok-images-and-videos/)
 
 Two more sources are available: **Tags** and **Favorites**. Favorites reads Grok's older Favorites list. Grok now keeps everything you make in your Library, so to save it all, use the whole library.
 
@@ -37,15 +37,15 @@ Permanently delete generated items created in a date range you choose, using the
 
 ### Video Gen Queue
 Click "🎯 Queue" in the popup and keep the queue panel open. Open an image's page on Grok, click the 🎯 button on the page, enter a prompt and click "Add to Queue". Repeat for other images, then click Start in the panel. The extension generates the videos one after another in your Grok tab. Free accounts can generate 50 videos with it; PRO has no limit. The generated videos appear in your Grok library.
-[Learn more →](https://grokmedia.kario-studio.com/video-gen-queue.html)
+[Learn more →](https://kariomedia.com/downloader/video-gen-queue/)
 
 ### Stream Capture (PRO)
 Turn it on and the extension collects images while Grok generates them on the page. Click "Download Captured" to save them, before you reload or close the tab. Images only.
-[Learn more →](https://grokmedia.kario-studio.com/stream-capture.html)
+[Learn more →](https://kariomedia.com/downloader/stream-capture/)
 
 ### Group by Project
 For Favorites: puts a source image and the videos made from it into one folder. Videos need PRO.
-[Learn more →](https://grokmedia.kario-studio.com/project-download.html)
+[Learn more →](https://kariomedia.com/downloader/project-download/)
 
 ## Free vs PRO
 
@@ -67,7 +67,7 @@ For Favorites: puts a source image and the videos made from it into one folder. 
 
 ## Changelog
 
-Full release notes: [Changelog](https://grokmedia.kario-studio.com/changelog.html)
+Full release notes: [Changelog](https://kariomedia.com/downloader/changelog/)
 
 ### v2.6.13 (Latest, 2026-12-30)
 - **Fix: Delete Old and the download date range use the dates on your own computer**: a day runs from midnight to midnight where you are. Before, a range could start and end some hours early or late, so items near its first or last day could be left out or included by mistake
@@ -217,6 +217,6 @@ GrokMediaDownloader respects your privacy. Scanning and downloading run in your 
 
 ## License
 
-GrokMediaDownloader is proprietary software published by [Kario Studio](https://grokmedia.kario-studio.com). This repository is for issue tracking and documentation only — it does not contain the extension source code.
+GrokMediaDownloader is proprietary software published by [Kario Studio](https://kariomedia.com/). This repository is for issue tracking and documentation only — it does not contain the extension source code.
 
 [Terms of Service](https://grokmedia.kario-studio.com/terms.html)
